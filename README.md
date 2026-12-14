@@ -65,9 +65,9 @@ Tested the following K values:
 | 5 | 98.61% |
 | 9 | 98.06% |
 
-**Best K Value:** Add result
+**Best K Value:** 5
 
-**Best Test Accuracy:** Add result%
+**Best Test Accuracy:** 98.61 %
 
 ## Results
 
