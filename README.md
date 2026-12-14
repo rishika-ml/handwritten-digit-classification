@@ -127,4 +127,4 @@ jupyter notebook
 
 **Rishika Mandal**
 
-[GitHub](https://github.com/rishika-ml) · [LinkedIn](https://www.linkedin.com/in/rishika-mandal-4b5ba536/)
+[GitHub](https://github.com/rishika-ml) · [LinkedIn](https://www.linkedin.com/in/rishika-mandal-4b5ba5366/)
